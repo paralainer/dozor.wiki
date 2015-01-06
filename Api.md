@@ -30,18 +30,29 @@
 {"teamCode": "<team_code_to_connect_to_game>"}
 ```    
 
-
-**DELETE** */api/game/team* - add team to game 
+**GET** */api/game/teams* - get list of game teams 
 
 >Input:
->
 ```json
-{"teamName":
-  {
-   "name": "<team_name>"
-  },
-  "gameId": "<game_id>"
-}
+{"gameId": "<game_id>"}
 ```    
 >
->Output is empty
+>Output:
+```json
+{"teams": [
+ {
+  "name": "<team_name>",
+  "code": "<team_code>",
+  "progress": "<tasks_completed_during_current_game>",
+  "time": "<current_game_time>",
+  "currentTask": {
+     "name": "<task_name>",
+     "time": "<task_execution_time>",
+     "limit": "<task_time_limit>",
+     "progress": "<progress_description>" 
+   }
+ },
+ ...
+]}
+```    
+
