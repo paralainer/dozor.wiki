@@ -1,9 +1,9 @@
 **POST** **/api/game** - create game
 
-Input:
+!Input:
 
-    `{"name": "<game_name>"}`
+!    `{"name": "<game_name>"}`
 
-Output:
+!Output:
 
-    `{"gameId": "<created_game_id>"`
+!   `{"gameId": "<created_game_id>"`
