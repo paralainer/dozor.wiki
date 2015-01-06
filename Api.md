@@ -8,4 +8,6 @@
 >
 >Output:
 >
->   `{"gameId": "<created_game_id>"`
+```json
+{"gameId": "<created_game_id>"}
+```
