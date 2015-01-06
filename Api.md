@@ -2,10 +2,9 @@
 
 >Input:
 >
->    ```json
-     {"name": "<game_name>"}
-     ```
-    
+```json
+{"name": "<game_name>"}
+```    
 >
 >Output:
 >
