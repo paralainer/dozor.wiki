@@ -1,6 +1,6 @@
 **POST** **/api/game** - create game
 
-!Input:
+>!Input:
 
 !    `{"name": "<game_name>"}`
 
